@@ -1,6 +1,6 @@
 # ROS 2 Jazzy Wheeled Robot #
 
-URDF model of a four-wheeled mobile robot with a rigid body rectangular chassis and fixed front-mounted LiDAR sesnor based on the [HPS-3D160-U ToF Solid-State LiDAR Sensor.]([text](https://wiki.dfrobot.com/dfr0728/)) Project focus primarily explores configuring URDF robot geometry, coordinate frames, URDF joints (revolute & fixed types), and URDF links.
+URDF model of a four-wheeled mobile robot with a rigid body rectangular chassis and fixed front-mounted LiDAR sensor based on the [HPS-3D160-U ToF Solid-State LiDAR Sensor.]([text](https://wiki.dfrobot.com/dfr0728/)) Project focus primarily explores configuring URDF robot geometry, coordinate frames, URDF joints (revolute & fixed types), and URDF links.
 
 ## Preview
 
