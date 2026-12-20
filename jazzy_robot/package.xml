@@ -4,7 +4,7 @@
   <name>jazzy_robot</name>
   <version>0.0.0</version>
   <description>4x4 Wheeled UGV</description>
-  <maintainer email="nickfrey77@todo.todo">nicolas frey</maintainer>
+  <maintainer email="nickfrey77@gmail.com">nicolas frey</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
